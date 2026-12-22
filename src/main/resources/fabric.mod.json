@@ -25,9 +25,9 @@
 		"better_minecart_with_furnace.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.16.0",
-		"minecraft": "~26.3",
-		"java": ">=25",
+		"fabricloader": ">=${fabric_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=${java_version}",
 		"fabric-events-interaction-v0": "*",
 		"fabric-lifecycle-events-v1": "*"
 	}

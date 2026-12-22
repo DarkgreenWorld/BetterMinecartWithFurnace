@@ -13,16 +13,25 @@ processResources {
 	def version = project.version
 	def name = project.mod_name
 	def id = project.mod_id
+	def fabric_version = project.loader_version
+	def minecraft_version = project.minecraft_version
+	def java_version = project.java_version
 	inputs.property "version", version
 	inputs.property "name", name
 	inputs.property "id", id
+	inputs.property "fabric_version", fabric_version
+	inputs.property "minecraft_version", minecraft_version
+	inputs.property "java_version", java_version
 	filteringCharset = "UTF-8"
 
 	filesMatching("fabric.mod.json") {
 		expand (
 			"version": version,
 			"name": name,
-			"id": id
+			"id": id,
+			"fabric_version": fabric_version,
+			"minecraft_version": minecraft_version,
+			"java_version": java_version
 		)
 	}
 }

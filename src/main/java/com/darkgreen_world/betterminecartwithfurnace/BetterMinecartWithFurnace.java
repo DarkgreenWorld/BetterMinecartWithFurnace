@@ -21,6 +21,5 @@ public class BetterMinecartWithFurnace implements ModInitializer {
 		ModConfig.load();
 		ServerLifecycleEvents.END_DATA_PACK_RELOAD.register((server, resourceManager, success) -> ModConfig.load());
 		MinecartWithFurnaceInteractions.register();
-		DispenserBehaviors.register();
 	}
 }
