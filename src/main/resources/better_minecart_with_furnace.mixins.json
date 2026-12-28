@@ -5,7 +5,8 @@
 	"mixins": [
 		"DispenserBlockMixin",
 		"MinecartFurnaceAccessor",
-		"MinecartFurnaceMixin"
+		"MinecartFurnaceMixin",
+		"NewMinecartBehaviorMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -143,7 +143,7 @@ public abstract class MinecartFurnaceMixin extends AbstractMinecart implements B
 			return push.horizontal().scale(thrust / length);
 		}
 
-		return movement.scale((push.dot(movement) < 0.0 ? -thrust : thrust) / speed);
+		return movement.scale((push.dot(movement) < -1.0E-6 * length * speed ? -thrust : thrust) / speed);
 	}
 
 	@Unique
